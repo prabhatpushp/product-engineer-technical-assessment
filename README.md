@@ -8,7 +8,7 @@ The design covers protected request intake, PMS integration, durable workflow or
 
 ## Start here
 
-**Primary submission:** [`05_COMPLETE_SUBMISSION.pdf`](./05_COMPLETE_SUBMISSION.pdf)
+**Primary submission:** [`AI_Powered_Dental_Insurance_Verification_Platform.pdf`](./AI_Powered_Dental_Insurance_Verification_Platform.pdf)
 
 This is the canonical, standalone assessment document. It contains the complete architecture, assumptions, service design, workflows, technology choices, trade-offs, failure handling, security controls, scalability approach, and delivery sequence.
 
@@ -16,11 +16,11 @@ This is the canonical, standalone assessment document. It contains the complete 
 
 | Document | Pages | Contents |
 |---|---:|---|
-| [`01_TECHNICAL_ASSESSMENT.pdf`](./01_TECHNICAL_ASSESSMENT.pdf) | 9 | Concise architecture assessment covering scope, assumptions, the high-level architecture, core services, correctness, technology choices, reliability, security, failure scenarios, and trade-offs. |
-| [`02_SERVICE_DESIGN.pdf`](./02_SERVICE_DESIGN.pdf) | 8 | Detailed internals for the API, PMS Integration, Verification Orchestrator, Provider Integration, AI Evidence, and Human Operations services, plus PostgreSQL topology, routing policy, and initial deployment boundaries. |
-| [`03_WORKFLOWS_AND_DIAGRAMS.pdf`](./03_WORKFLOWS_AND_DIAGRAMS.pdf) | 7 | Visual reference containing the high-level architecture, verification route decision tree, lifecycle, service orchestration, and PMS OAuth connection flow. |
-| [`04_DECISIONS_AND_FAILURE_HANDLING.pdf`](./04_DECISIONS_AND_FAILURE_HANDLING.pdf) | 6 | Focused review of assumptions, technology decisions, architectural trade-offs, failure scenarios, safe recovery behavior, and non-functional requirements. |
-| [`05_COMPLETE_SUBMISSION.pdf`](./05_COMPLETE_SUBMISSION.pdf) | 14 | Complete standalone submission combining the architecture, six-service design, five diagrams, data and scaling strategy, consistency controls, security, observability, failure handling, and phased delivery plan. |
+| [`Technical_System_Design.pdf`](./Technical_System_Design.pdf) | 9 | Concise architecture assessment covering scope, assumptions, the high-level architecture, core services, correctness, technology choices, reliability, security, failure scenarios, and trade-offs. |
+| [`Service_Architecture_and_Responsibilities.pdf`](./Service_Architecture_and_Responsibilities.pdf) | 8 | Detailed internals for the API, PMS Integration, Verification Orchestrator, Provider Integration, AI Evidence, and Human Operations services, plus PostgreSQL topology, routing policy, and initial deployment boundaries. |
+| [`Workflows_and_Diagrams.pdf`](./Workflows_and_Diagrams.pdf) | 7 | Visual reference containing the high-level architecture, verification route decision tree, lifecycle, service orchestration, and PMS OAuth connection flow. |
+| [`Architecture_Decisions_and_Failure_Handling.pdf`](./Architecture_Decisions_and_Failure_Handling.pdf) | 6 | Focused review of assumptions, technology decisions, architectural trade-offs, failure scenarios, safe recovery behavior, and non-functional requirements. |
+| [`AI_Powered_Dental_Insurance_Verification_Platform.pdf`](./AI_Powered_Dental_Insurance_Verification_Platform.pdf) | 14 | Complete standalone submission combining the architecture, six-service design, five diagrams, data and scaling strategy, consistency controls, security, observability, failure handling, and phased delivery plan. |
 
 All PDF contents pages contain clickable links to their corresponding sections.
 
@@ -39,11 +39,11 @@ The five diagrams cover:
 
 ## Suggested review order
 
-1. Read `05_COMPLETE_SUBMISSION.pdf` for the complete proposal.
-2. Use `03_WORKFLOWS_AND_DIAGRAMS.pdf` for a quick visual walkthrough.
-3. Consult `02_SERVICE_DESIGN.pdf` for service-level implementation details.
-4. Consult `04_DECISIONS_AND_FAILURE_HANDLING.pdf` for risks and decision rationale.
-5. Use `01_TECHNICAL_ASSESSMENT.pdf` as the concise architecture summary.
+1. Read `AI_Powered_Dental_Insurance_Verification_Platform.pdf` for the complete proposal.
+2. Use `Workflows_and_Diagrams.pdf` for a quick visual walkthrough.
+3. Consult `Service_Architecture_and_Responsibilities.pdf` for service-level implementation details.
+4. Consult `Architecture_Decisions_and_Failure_Handling.pdf` for risks and decision rationale.
+5. Use `Technical_System_Design.pdf` as the concise architecture summary.
 
 ## Core design principles
 
